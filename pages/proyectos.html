@@ -9,51 +9,55 @@
     
 </head>
 <body>
-    <header>
-            <nav>
-            <ul>
+    <header class="header">
+        <img src="../assets/tytravelslogo.png" alt="Logo Ty Travels" class="logo">
+        <nav class="navbar">
+        <ul class="lista-nav">
             <li>
-                <a href="../index.html">Inicio</a>
+                <a class="enlace-nav" href="../index.html">Inicio</a>
             </li>
             <li>
-                <a href="./sobre-mi.html">Sobre mi</a>
+                <a class="enlace-nav" href="./sobre-mi.html">Sobre mi</a>
             </li>
             <li>
-                <a href="./proyectos.html">Proyectos</a>
+                <a class="enlace-nav" href="./proyectos.html">Proyectos</a>
             </li>
             <li>
-                <a href="./faq.html">FAQ</a>
+                <a class="enlace-nav" href="./servicios.html">Servicios</a>
             </li>
             <li>
-                <a href="./contacto.html">Contacto</a>
+                <a class="enlace-nav" href="./contacto.html">Contacto</a>
             </li>
             </ul>
-            </nav>
+        </nav>
     </header>
 <main>
-    <section>
+    <section class="destinos">
+        <div class="destinos-intro">
         <h1 class="titulos">Nuestros destinos</h1>
         <p class="parrafos"> Te invitamos a descubrirlos.</p>
+        </div>
     </section>
     <section>
         <h2 class="subtitulos">Destinos destacados </h2>
-        <p class="parrafos">Conoce algunos de ellos.</p>
-        <figure>
+        <div class="cards">
+        <figure class="card">
             <img src="../assets/destinodisney.png" alt="Castillo de Disney World">
-            <figcaption>Disney World, Estados Unidos.</figcaption>
+            <figcaption class="card-contenido">Disney World, Estados Unidos.</figcaption>
         </figure>
-        <figure>
+        <figure class="card">
             <img src="../assets/destinosanandres.png" alt="Playa de San Andrés, Colombia">
-            <figcaption>Isla San Andrés, Colombia.</figcaption>
+            <figcaption class="card-contenido">Isla San Andrés, Colombia.</figcaption>
         </figure>
-        <figure>
+        <figure class="card">
             <img src="../assets/destinoparis.png" alt="Torre Eiffel en París">
-            <figcaption>Torre Eiffel en París, Francia.</figcaption>
+            <figcaption class="card-contenido">Torre Eiffel en París, Francia.</figcaption>
         </figure>
+        </div>
     
 
-        <article>
-        <h3>Experiencias inolvidables.</h3>
+        <article class="destinos-cierre">
+        <h3 class="subtitulos">Experiencias inolvidables.</h3>
         <p class="parrafos">En Ty Travels buscamos que cada viaje sea una oportunidad para descubrir nuevos lugares, conocer diferentes culturas y crear recuerdos únicos</p>
         </article>
     </section>
@@ -64,19 +68,29 @@
 <footer>
 <p class="parrafos">© 2026 Ty Travels. Todos los derechos reservados.</p>
         <p class="parrafos">Seguinos en nuestras redes sociales:</p>
-        <ul>
+        <ul class="lista-nav">
         <li>
-        <a href="https://www.instagram.com/" target="_blank"> 
+        <a class="enlace-nav" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"> 
             <img src="../assets/instagram.png" alt="Logo de Instagram" class="rrss">
         </a>
         </li>
         <li>
-        <a href="https://www.facebook.com/" target="_blank"> 
+        <a class="enlace-nav" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"> 
             <img src="../assets/facebook.png" alt="Logo de Facebook" class="rrss">
         </a>
         </li>
         </ul>
 </footer>
+
+<div class="whatsapp-flotante">
+    <a href="https://wa.me/5491122334455"
+    target="_blank"
+    rel="noopener"
+    aria-label="Contactanos por WhatsApp"
+    >
+<img src="../assets/whatsapp.png" alt="logo de whatsapp">
+</a>
+</div>
 
 </body>
 </html>

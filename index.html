@@ -9,55 +9,62 @@
 </head>
 <body>
 
-    <header>
+    <header class="header">
         <img src="./assets/tytravelslogo.png" alt="Logo ty Travels" class="logo">
-    <nav>
-            <ul>
+        <nav class="navbar">
+        <ul class="lista-nav">
             <li>
-                <a href="index.html">Inicio</a>
+                <a class="enlace-nav" href="index.html">Inicio</a>
             </li>
             <li>
-                <a href="./pages/sobre-mi.html">Sobre mi</a>
+                <a class="enlace-nav" href="./pages/sobre-mi.html">Sobre mi</a>
             </li>
             <li>
-                <a href="./pages/proyectos.html">Proyectos</a>
+                <a class="enlace-nav" href="./pages/proyectos.html">Proyectos</a>
             </li>
             <li>
-                <a href="./pages/faq.html">FAQ</a>
+                <a class="enlace-nav" href="./pages/servicios.html">Servicios</a>
             </li>
             <li>
-                <a href="./pages/contacto.html">Contacto</a>
+                <a class="enlace-nav" href="./pages/contacto.html">Contacto</a>
             </li>
-            </ul>
+        </ul>
         </nav>
     </header>
 
 <main>
-    <section>
+    <section class="hero">
+        <div class="hero-texto">
         <h1 class="titulos"> Ty Travels </h1>
-        <h2 class="subtitulos"> Te llevamos a recorrer el mundo</h2>
-        <p class="parrafos"> Vas a conectar con la esencia de cada destino, sus culturas, costumbres y experiencias más auténticas.</p>
-        <figure>
-        <img src="./assets/destinoobelisco.png" alt="Paisaje turístico">
+        <h2 class="subtitulos"> Descubrí el mundo, nosotros te acompañamos.</h2>
+        <p class="parrafos">Conectá con la esencia de cada destino, descubrí nuevas culturas y disfrutá experiencias auténticas.</p>
+        </div>
+        <figure class="hero-imagen">
+        <img class="imagen" src="./assets/destinoobelisco.png" alt="Paisaje turístico">
         <figcaption> Viví la experiencia. </figcaption>
         </figure>
-        </section>
+    </section>
 
-    <section> 
-        <h2 class="subtitulos"> Descubrí nuevos destinos con Ty Travels</h2>
-        <p class="parrafos">Organizamos experiencias de viajes, buscando que cada destino se convierta en un recuerdo inolvidable.</p>
-        <article> 
-            <h3>Viajes personalizados</h3>
-            <p class="parrafos">Diseñamos experiencias según gustos y necesidades de cada pasajero.</p>
+    <section class="servicios">
+        <div class="servicios-intro">
+        <h2 class="subtitulos"> Tu próximo destino comienza acá </h2>
+        <p class="parrafos">Somos una agencia de turismo dedicada a conectar personas con destinos y experiencias, brindando asesoramiento y propuestas para hacer realidad cada proyecto.</p>
+        </div>
+        <div class="servicios-contenedor">
+        <article class="servicio"> 
+            <h3 class="subtitulos" >Viajes personalizados </h3>
+            <p class="parrafos">Diseñamos experiencias de viaje adaptadas a los gustos, intereses y necesidades de cada pasajero.</p>
+        
         </article>
-        <article>
-            <h3>Asesoramiento turístico</h3>
-            <p class="parrafos"> Te acompañamos en la elección de destinos, alojamientos y actividades.</p>
+        <article class="servicio">
+            <h3 class="subtitulos">Asesoramiento turístico</h3>
+            <p class="parrafos"> Te acompañamos en la elección de destinos, alojamientos y actividades para que disfrutes cada etapa del viaje.</p>
         </article>
-        <article>
-            <h3>Destinos inolvidables</h3>
-            <p class="parrafos">Buscamos que cada viaje sea una experiencia única.</p>
+        <article class="servicio">
+            <h3 class="subtitulos">Destinos inolvidables</h3>
+            <p class="parrafos">Descubrí lugares únicos, conocé nuevas culturas y viví experiencias que se convertirán en recuerdos inolvidables.</p>
         </article>
+        </div>
 
     </section>
 </main>
@@ -66,19 +73,29 @@
 <footer>
 <p class="parrafos">© 2026 Ty Travels. Todos los derechos reservados.</p>
         <p class="parrafos">Seguinos en nuestras redes sociales:</p>
-        <ul>
+        <ul class="lista-nav">
         <li>
-        <a href="https://www.instagram.com/" target="_blank"> 
+        <a class="enlace-nav" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"> 
             <img src="./assets/instagram.png" alt="Logo de Instagram" class="rrss">
         </a>
         </li>
         <li>
-        <a href="https://www.facebook.com/" target="_blank"> 
+        <a class="enlace-nav" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"> 
             <img src="./assets/facebook.png" alt="Logo de Facebook" class="rrss">
         </a>
         </li>
         </ul>
 </footer>
+
+<div class="whatsapp-flotante">
+    <a href="https://wa.me/5491122334455"
+    target="_blank"
+    rel="noopener"
+    aria-label="Contactanos por WhatsApp"
+    >
+<img src="./assets/whatsapp.png" alt="logo de whatsapp">
+</a>
+</div>
 
 </body>
 </html>
