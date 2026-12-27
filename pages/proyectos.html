@@ -4,6 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <title> Ty Travels | Proyectos </title>
     <link rel="shortcut icon" href="../assets/tytravelslogo.png" type="image/x-icon">
     <link rel="stylesheet" href="../styles/styles.css">
@@ -11,28 +13,36 @@
 </head>
 
 <body>
-    <header class="header">
-        <img src="../assets/tytravelslogo.png" alt="Logo Ty Travels" class="logo">
-        <nav class="navbar">
-            <ul class="lista-nav">
-                <li>
-                    <a class="enlace-nav" href="../index.html">Inicio</a>
-                </li>
-                <li>
-                    <a class="enlace-nav" href="./sobre-mi.html">Sobre mi</a>
-                </li>
-                <li>
-                    <a class="enlace-nav" href="./proyectos.html">Proyectos</a>
-                </li>
-                <li>
-                    <a class="enlace-nav" href="./servicios.html">Servicios</a>
-                </li>
-                <li>
-                    <a class="enlace-nav" href="./contacto.html">Contacto</a>
-                </li>
-            </ul>
-        </nav>
-    </header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="../index.html">
+                <img src="../assets/tytravelslogo.png" alt="Logo ty Travels" class="logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link " href="../index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./sobre-mi.html">Sobre mi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="./proyectos.html">Proyectos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./servicios.html">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./contacto.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
     <main class="main-proyectos">
         <section class="destinos">
             <div class="destinos-intro">
@@ -43,36 +53,54 @@
         <section>
             <h2 class="subtitulos"> Destinos destacados </h2>
             <div class="cards">
-                <figure class="card disney">
-                    <img src="../assets/destinodisney.png" alt="Castillo de Disney World">
-                    <figcaption class="card-contenido">
-                        <h3 class="subtitulos"> Disney World, Estados Unidos.</h3>
-                        <p class="parrafos">Disney World es uno de los complejos de entretenimiento más famosos del mundo. Cuenta con parques temáticos, espectáculos, atracciones y espacios inspirados en películas y personajes de Disney. Es un destino lleno de magia y diversión para todas las edades.</p>
-                    </figcaption>
-                </figure>
-                <figure class="card sandres">
-                    <img src="../assets/destinosanandres.png" alt="Playa de San Andrés, Colombia">
-                    <figcaption class="card-contenido">
-                        <h3 class="subtitulos"> Isla San Andrés, Colombia.</h3>
-                        <p class="parrafos">San Andrés se destaca por sus playas de arena blanca y sus aguas cristalinas, conocidas por sus siete tonalidades de azul. Sus arrecifes de coral, la diversidad marina y el clima tropical la convierten en un lugar ideal para practicar snorkel y disfrutar del mar Caribe.</p>
-                    </figcaption>
-                </figure>
-                <figure class="card paris">
-                    <img src="../assets/destinoparis.png" alt="Torre Eiffel en París">
-                    <figcaption class="card-contenido">
-                        <h3 class="subtitulos"> Torre Eiffel, Francia.</h3>
-                    <p class="parrafos">Ubicada en París, la Torre Eiffel es uno de los monumentos más reconocidos del mundo. La ciudad también ofrece museos, arquitectura histórica, cafeterías tradicionales y paseos junto al río Sena, que reflejan su riqueza cultural y artística.</p>
-                </figcaption>
-                </figure>
-                <figure class="card africa">
-                    <img src="../assets/destinoafrica.png" alt="Tanzania, africa">
-                    <figcaption class="card-contenido">
-                        <h3 class="subtitulos"> Tanzania, África.</h3>
-                    <p class="parrafos">Tanzania es conocida por sus extensas sabanas, parques nacionales y gran diversidad de animales salvajes. El Parque Nacional Serengeti y el cráter del Ngorongoro son algunos de sus principales atractivos, ideales para conocer la fauna africana y sus paisajes naturales.</p>
-                </figcaption>
-                </figure>
-            </div>
+                <div class="card disney">
+                    <img src="../assets/destinodisney.png" class="card-img-top" alt="Castillo de Disney World">
+                    <div class="card-body card-contenido">
+                        <h5 class="card-title subtitulos">Disney World, Estados Unidos.</h5>
+                        <p class="card-text parrafos">Disney World es uno de los complejos de entretenimiento más
+                            famosos del mundo.
+                            Cuenta con parques temáticos, espectáculos, atracciones y espacios inspirados en películas y
+                            personajes de
+                            Disney. Es un destino lleno de magia y diversión para todas las edades.</p>
+                        <a href="#" class="btn btn-primary">Reserva</a>
+                    </div>
+                </div>
 
+                <div class="card sandres">
+                    <img src="../assets/destinosanandres.png" class="card-img-top" alt="Playa de San Andrés, Colombia">
+                    <div class="card-body card-contenido">
+                        <h5 class="card-title subtitulos">Isla San Andrés, Colombia.</h5>
+                        <p class="card-text parrafos">San Andrés se destaca por sus playas de arena blanca y sus aguas
+                            cristalinas, conocidas por sus siete tonalidades de azul. Sus arrecifes de coral, la
+                            diversidad marina y el clima tropical la convierten en un lugar ideal para practicar snorkel
+                            y disfrutar del mar Caribe.</p>
+                        <a href="#" class="btn btn-primary">Reserva</a>
+                    </div>
+                </div>
+
+                <div class="card paris">
+                    <img src="../assets/destinoparis.png" class="card-img-top" alt="Torre Eiffel en París">
+                    <div class="card-body card-contenido">
+                        <h5 class="card-title subtitulos">Torre Eiffel, Francia.</h5>
+                        <p class="card-text parrafos">Ubicada en París, la Torre Eiffel es uno de los monumentos más
+                            reconocidos del mundo. La ciudad también ofrece museos, arquitectura histórica, cafeterías
+                            tradicionales y paseos junto al río Sena, que reflejan su riqueza cultural y artística.</p>
+                        <a href="#" class="btn btn-primary">Reserva</a>
+                    </div>
+                </div>
+
+                <div class="card africa">
+                    <img src="../assets/destinoafrica.png" class="card-img-top" alt="Tanzania, africa">
+                    <div class="card-body card-contenido">
+                        <h5 class="card-title subtitulos">Tanzania, África.</h5>
+                        <p class="card-text parrafos">Tanzania es conocida por sus extensas sabanas, parques nacionales
+                            y gran diversidad de animales salvajes. El Parque Nacional Serengeti y el cráter del
+                            Ngorongoro son algunos de sus principales atractivos, ideales para conocer la fauna africana
+                            y sus paisajes naturales.</p>
+                        <a href="#" class="btn btn-primary">Reserva</a>
+                    </div>
+                </div>
+            </div>
 
             <article class="destinos-cierre">
                 <h3 class="subtitulos">Experiencias inolvidables.</h3>
@@ -107,6 +135,9 @@
         </a>
     </div>
 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
 </body>
 
 </html>
